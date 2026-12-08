@@ -97,7 +97,7 @@ small{font-size:var(--fs-caption)}
   .top .wrap{flex-wrap:wrap;gap:0 12px;min-height:0;padding-top:10px}
   .brand{order:1;padding:8px 0}
   .nav-right{order:2;margin-left:auto}
-  .nav{order:3;width:100%;margin:0 -2px;padding:0 2px;gap:22px;overflow-x:auto;scrollbar-width:none}
+  .nav{order:3;width:100%;margin:0 -2px;padding:0 2px;gap:4px 22px;flex-wrap:wrap;overflow:visible}
   .nav::-webkit-scrollbar{display:none}
   .nav a{min-height:44px}
 }
