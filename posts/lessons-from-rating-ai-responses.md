@@ -1,4 +1,4 @@
-From August 2023 to January 2024 I worked as an AI Trainer at Scale AI. My job was to rate AI responses for accuracy, quality and instruction-following, write prompts, and give feedback that would help improve the models. I can't share project details, but the habits I built there changed how I review work as an engineer.
+From August 2023 to January 2024 I worked as an AI Trainer. My job was to rate AI responses for accuracy, quality and instruction-following, write prompts, and give feedback that would help improve the models. I can't share project details, but the habits I built there changed how I review work as an engineer.
 
 ## 1. "Sounds right" is not the same as "is right"
 
@@ -40,4 +40,4 @@ The work had both quality standards and deadlines. The way to meet both was cons
 
 ## Why this matters now
 
-AI tools are becoming part of everyday software work. Knowing how to evaluate their output carefully, and not just accept it, is becoming an engineering skill in its own right. My time at Scale AI gave me a head start on that habit, and I use it every day.
+AI tools are becoming part of everyday software work. Knowing how to evaluate their output carefully, and not just accept it, is becoming an engineering skill in its own right. My time as an AI Trainer gave me a head start on that habit, and I use it every day.

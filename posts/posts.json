@@ -1,5 +1,16 @@
 [
   {
+    "slug": "how-i-test-ai-built-code",
+    "title": "How I test AI-written code before I trust it",
+    "date": "2026-12-08",
+    "summary": "I direct AI tools to build my projects. Here is the checklist I run before anything goes live.",
+    "tags": [
+      "ai",
+      "testing"
+    ],
+    "readingTime": "3 min read"
+  },
+  {
     "slug": "product-management-for-pixel-streaming",
     "title": "Managing Pixel Streaming as a product",
     "date": "2026-11-26",
@@ -23,7 +34,7 @@
   },
   {
     "slug": "lessons-from-rating-ai-responses",
-    "title": "What I learned rating AI responses at Scale AI",
+    "title": "What I learned rating AI responses",
     "date": "2026-11-18",
     "summary": "Six habits from my time as an AI Trainer that changed how I review code, give feedback and judge quality as an engineer.",
     "tags": [
