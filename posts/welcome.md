@@ -7,7 +7,7 @@ This blog is where I'll write down what I learn along the way.
 - **Full-stack engineering**: building and maintaining apps with React, Next.js, Express and MongoDB, including auth, payments and admin dashboards.
 - **Real-time 3D in the browser**: working with Unreal Engine and Pixel Streaming.
 - **Working remotely**: keeping delivery on track and working with clients across time zones.
-- **AI evaluation**: what I learned rating model responses for accuracy and instruction-following as an AI Trainer at Scale AI.
+- **AI evaluation**: what I learned rating model responses for accuracy and instruction-following as an AI Trainer.
 - **Problem solving**: lessons from 100+ programming contests and 1,500+ solved problems.
 
 ## Say hello
